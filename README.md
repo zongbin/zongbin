@@ -1,4 +1,7 @@
-## Hi there 👋
+## 我是程序员Tick
+---
+我是一名94年的程序员，喜欢徒步、游泳。欢迎和我交流
+
 
 <!--
 **zongbin/zongbin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
